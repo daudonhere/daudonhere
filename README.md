@@ -8,7 +8,7 @@
 
 <p align="center">
   <img
-    width="90%"
+    width="80%"
     src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=daudonhere&theme=graywhite&animation=sequence&name=Daud+Smith"
     alt="Profile SUmmary"
   />
@@ -18,29 +18,14 @@
 
 <p align="center">
   <img
-    width="39%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=daudonhere&theme=graywhite&animation=sequence"
-    alt="Profile Summary"
-  />
-  <img
-    width="39%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=daudonhere&theme=graywhite&animation=sequence&timeZone=Pacific%2FGuadalcanal"
-    alt="Profile Activity"
-  />
-</p>
-
-<br />
-
-<p align="center">
-  <img
-    width="39%"
+    width="40%"
     src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=daudonhere&theme=graywhite&animation=sequence"
     alt="Repositories Per Language"
   />
   <img
-    width="39%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=daudonhere&theme=graywhite&animation=sequence"
-    alt="Most Commit Language"
+    width="40%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=daudonhere&theme=graywhite&animation=sequence&timeZone=Pacific%2FGuadalcanal"
+    alt="Profile Activity"
   />
 </p>
 
@@ -69,7 +54,7 @@
 <p align="center">
   <img
     width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&color=4f4f4f&height=180&section=footer&fontColor=FFFFFF&fontFamily=sans-serif"
+    src="https://capsule-render.vercel.app/api?type=waving&color=4f4f4f&height=180&section=footer"
     alt="Footer"
   />
 </p>

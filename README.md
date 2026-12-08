@@ -29,28 +29,6 @@
   />
 </p>
 
-<br />
-
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/daudonhere/daudonhere/output/pacman-contribution-graph-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/daudonhere/daudonhere/output/pacman-contribution-graph.svg"
-    />
-    <img
-      width="100%"
-      alt="Green Pacman contribution graph"
-      src="https://raw.githubusercontent.com/daudonhere/daudonhere/output/pacman-contribution-graph.svg"
-    />
-  </picture>
-</p>
-
-<br />
-
 <p align="center">
   <img
     width="100%"

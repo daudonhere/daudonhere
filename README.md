@@ -1,7 +1,7 @@
 <p align="center">
   <img
     width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&height=220&color=000000&reversal=true&text=No+Better+Friend%2C+No+Worse+Enemy&textBg=false&fontColor=09ff00&fontSize=24&fontAlign=50&fontAlignY=35&animation=fadeIn&rotate=0&strokeWidth=0&desc=Be+polite%2C+be+professional%2C+but+have+a+plan+to+kill+everybody+you+meet.&descSize=18&descAlign=50&descAlignY=50"
+    src="https://capsule-render.vercel.app/api?type=waving&height=220&color=000000&reversal=true&text=No+Better+Friend%2C+No+Worse+Enemy&textBg=false&fontColor=80ff00&fontSize=24&fontAlign=50&fontAlignY=35&animation=fadeIn&rotate=0&strokeWidth=0&desc=Be+polite%2C+be+professional%2C+but+have+a+plan+to+kill+everybody+you+meet.&descSize=18&descAlign=50&descAlignY=50"
     alt="Header"
   />
 </p>

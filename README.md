@@ -1,20 +1,45 @@
 <p align="center">
   <img
     width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&color=2ebf0a&height=250&section=header&text=No%20Better%20Friend,%20No%20Worse%20Enemy.&fontColor=FFFFFF&fontSize=28&animation=fade&fontAlignY=40"
+    src="https://capsule-render.vercel.app/api?type=waving&height=220&color=4f4f4f&reversal=true&text=No+Better+Friend%2C+No+Worse+Enemy&textBg=false&fontColor=ffffff&fontSize=28&fontAlign=50&fontAlignY=35&animation=fadeIn&rotate=0&strokeWidth=0&desc=Be+polite%2C+be+professional%2C+but+have+a+plan+to+kill+everybody+you+meet.&descSize=19&descAlign=50&descAlignY=50"
     alt="Header"
   />
 </p>
 
 <p align="center">
   <img
+    width="90%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=daudonhere&theme=graywhite&animation=sequence&name=Daud+Smith"
+    alt="Profile SUmmary"
+  />
+</p>
+
+<br />
+
+<p align="center">
+  <img
     width="39%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=daudonhere&theme=github_dark"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=daudonhere&theme=graywhite&animation=sequence"
+    alt="Profile Summary"
+  />
+  <img
+    width="39%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=daudonhere&theme=graywhite&animation=sequence&timeZone=Pacific%2FGuadalcanal"
+    alt="Profile Activity"
+  />
+</p>
+
+<br />
+
+<p align="center">
+  <img
+    width="39%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=daudonhere&theme=graywhite&animation=sequence"
     alt="Repositories Per Language"
   />
   <img
     width="39%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=daudonhere&theme=github_dark"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=daudonhere&theme=graywhite&animation=sequence"
     alt="Most Commit Language"
   />
 </p>
@@ -44,7 +69,7 @@
 <p align="center">
   <img
     width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&color=2ebf0a&height=180&section=footer&fontColor=FFFFFF&fontFamily=sans-serif"
+    src="https://capsule-render.vercel.app/api?type=waving&color=4f4f4f&height=180&section=footer&fontColor=FFFFFF&fontFamily=sans-serif"
     alt="Footer"
   />
 </p>
